@@ -1,0 +1,4 @@
+slides_root: /data/unlock/slides      # {cohort}/{slide_id}.svs
+coords_root: /data/unlock/coords      # {cohort}/{slide_id}.npy, tissue tile grid (row, col)
+labels_root: /data/unlock/labels      # {cohort}/labels.csv (+ PTRC-HGSOC/labels_extended.csv)
+work_root: /data/unlock/work          # index, features and results are written here
